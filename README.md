@@ -1,5 +1,7 @@
 # webbiz-page-design｜做頁面流程
 
+[![授權：MIT](https://img.shields.io/badge/%E6%8E%88%E6%AC%8A-MIT-yellow)](LICENSE) [![版本：0.1.0](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.1.0-blue)](CHANGELOG.md) [![類型：Agent Skill](https://img.shields.io/badge/%E9%A1%9E%E5%9E%8B-Agent%20Skill-green)](https://agentskills.io/) ![語言：繁體中文](https://img.shields.io/badge/%E8%AA%9E%E8%A8%80-%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-orange)
+
 給 Claude Code 這類 AI 用的技能（skill）。它管的是做一頁網頁的順序：哪些事先決定，哪些事後決定。設計和文案怎麼做，可以搭配別的技能。
 
 ## 怎麼來的
